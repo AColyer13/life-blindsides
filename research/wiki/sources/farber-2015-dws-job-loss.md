@@ -1,0 +1,48 @@
+# Job loss rates from the Displaced Workers Survey, 1981–2013
+
+Status: KEEP for the rates and coefficients printed below. NBER working paper, opened at the publisher URL. Not deposited in `raw/`. The PDF states that NBER working papers are not peer-reviewed. The Journal of Labor Economics version, July 2017, doi 10.1086/692353, returned 403. Princeton working paper 589a, October 26, 2016, which extends the window through 2015, returned 401. On 2026-12-05 the same Princeton bitstream still returned 401, and Unpaywall still listed the journal article as closed. Those later files were not opened, so nothing in them is kept. The 2008 sector split is [[farber-2008-job-loss-by-sector]]. The January 2010 sex split of post-loss employment is [[farber-2011-post-displacement-status]].
+
+- Author: Henry S. Farber, Princeton University. See [[henry-farber]].
+- Locator: NBER Working Paper 21216, May 2015. “Job Loss in the Great Recession and Its Aftermath: U.S. Evidence from the Displaced Workers Survey.” Section 4, pages 7–11; section 5, pages 11–15; Table 1, page 15; section 6.1, pages 19–21; section 6.2.1, pages 22–23; section 6.2.2, pages 30–31; concluding remarks, page 32
+- URL: https://www.nber.org/system/files/working_papers/w21216/w21216.pdf
+- Survey: Displaced Workers Survey supplements to the Current Population Survey, even years 1984 through 2014. The paper says it uses 1,203,109 people ages 20 to 64. Footnote 6: counts in the figures are weighted with the CPS sampling weights. The survey is the BLS supplement. The rates on this page are Farber’s, not a BLS published displacement rate. See [[bureau-of-labor-statistics]].
+
+## What the rate is
+
+Section 3 quotes the January 2010 question. It asks whether, from January 2007 through December 2009, the person lost or left a job because the plant or company closed or moved, the position or shift was abolished, work was insufficient, or for another similar reason. The recall window was five years in the 1984–1992 surveys and three years from 1994. Footnote 4 says Farber reweights the series so the rates are comparable across that break, and it sends the procedure to Farber (1997) and Farber (2004). Those two papers were not opened. SUPERSEDED 2026-12-06 for the 1997 half. [[farber-1997-changing-face-job-loss]] prints equation (1), with PSID fractions 0.3017 and 0.2705. That paper’s own 1981–83 rate is 0.133, not this file’s 12.8 percent. Farber (2004) was still not opened. This file does not print the weights.
+
+The rate in section 4 is an adjusted three-year job-loss rate. It is not the long-tenured rate in [[helwig-2004-displacement-rates]]. Helwig divides long-tenured displacements by a tenure-adjusted count of workers who already had three years on the job, and he drops the year closest to the interview. Farber’s rate covers ages 20 to 64, uses a three-year window, and includes the shorter tenures that Helwig’s 2.5 percent leaves out. This paper does not print a job-loss rate by sex, by race, or by industry.
+
+The follow-up questions, since 1994, were asked only for three reasons: slack work, a plant closing, or a position or shift abolished. Farber calls those the “big three.” He says the post-job-loss analysis uses only those reasons, in every year, and ignores losses more than three years before the 1984–1992 interviews. Section 4, the rate section, does not repeat that restriction.
+
+He also writes that reported job loss is higher in the year just before the survey than in the two earlier years, and he cites Topel (1990), which was not opened. The correlation of the job-loss rate with the unemployment rate in the year before the survey is 0.79. The correlation with the three-year average unemployment rate is 0.45.
+
+## The rates section 4 prints
+
+Figure 5, text on page 8. The adjusted three-year job-loss rate was 16.0 percent in 2007–2009 and 12.8 percent in 1981–83. He pairs those windows with unemployment rates of 9.3 percent in 2009 and 9.6 percent in 1983. The abstract’s “almost one in six” is this 16.0 percent. Sixteen percent is 1 in 6.25.
+
+Figure 6, education, ages covered by the same rate. Twelve years of education: 9.4 percent in 1997–99, 14.3 percent in 1981–83, and 19.4 percent in 2007–09. At least sixteen years: 5.4 percent in 1987–89, 6.9 percent in 1981–83, and 11.0 percent in 2007–2009. [[farber-2003-job-loss-1981-2001]] Appendix Table 3 prints 0.143 and 0.069 for 1981–83, and 0.054 for sixteen or more years in 1987–89. Those three match. The same table prints 0.090 for twelve years in 1997–99. That cell and this 9.4 percent are contested. [[farber-2005-job-loss-dws]] reprints 8.9 percent for the same cell. That article is Economic Perspectives, second quarter 2005. It is not the 2004 chapter. Its college rate of 9.9 percent in 2001–03 is not this file’s 11.0 percent in 2007–09. The 2004 chapter this file cites for the weights is still unopened. The 2003 draft is not that chapter. The same subsection then says the college-graduate rate rose from 6 percent in 2005–07 to 11 percent in 2007–09, and that college-educated workers were at 7.4 percent in 2011–13 against 6.0 percent in 2005–07. The 6 and the 11 match the 6.0 and the 11.0 already given for sixteen or more years. They are the same education contrast, once rounded and once to a tenth.
+
+Figure 7, age. The text says rates are highest at ages 20–29, and that ages 40–49 and 50–64 are very similar. The only age pair it prints is ages 30–39: 10.1 percent in 2011–13 and 8.2 percent in 2005–07.
+
+Figure 8, tenure, 1993–2013. Tenure for job losers comes from the Displaced Workers Survey. Tenure for people who did not lose a job comes from the mobility supplement, measured at the survey date rather than during the three-year window. The text says the rate falls with tenure in every year. The only numbers it prints are for more than 10 years: about 3.2 percent in 2005–07, almost doubling to about 6.3 percent in the Great Recession. The word “about” is the paper’s.
+
+## After the loss
+
+Figure 9. In the 2010 survey, covering 2007–2009, the share of job losers employed at the survey date was less than 50 percent, lower than in any earlier survey in the figure. The unemployment share among job losers was about 40 percent. Footnote 8 says that share uses all job losers as the base, not job losers in the labor force. The share not in the labor force was about 10 percent in every year.
+
+Table 1 is a linear probability model of post-loss outcomes, pooled across the 1984–2014 surveys, weighted by the CPS weights. It is not a job-loss rate. The base is a white man in 1984, age 20–24, with 12 years of education and less than one year of tenure, who lost a job in the calendar year before the survey. Column 1, employed at the survey, N = 64,595. Sixteen or more years of education: 0.1252 (standard error 0.0054), which is the prose’s college–high-school gap of 12.5 percentage points. Female: −0.0595 (0.0041). Nonwhite: −0.1062 (0.0059). Age 55–64: −0.1612 (0.0093). Age 35–44: −0.0014 (0.0075). The difference between those two age coefficients is 0.1598, which is the prose’s “about 16 percentage points” for ages 55–64 relative to ages 35–44. The age base of the regression is 20–24, not 35–44.
+
+Section 6.1. The share of post-loss jobs that were part time rose from 17.7 percent in 2008 to 23.6 percent in 2010, and it was 21.7 percent in 2014. Part time means less than 35 hours. Among people who had lost a full-time job, the part-time share at the survey date was 20 percent in 2010 and 15.9 percent in January 2014. Footnote 12 says the 1994 CPS hours questions may have raised the share reporting part-time work on the current job. The question about the lost job did not change.
+
+Section 6.2.1. For reemployed job losers who were not self-employed on either job, the average decline in real weekly earnings was 17.5 percent in the Great Recession, against 14.1 percent in 1984 and 15.9 percent in 1992. For jobs lost in 2011–13 the decline was 6.4 percent. Earnings are deflated by the CPI, 1982–84 = 100.
+
+Section 6.2.2, full-time to full-time transitions only. For 2007–09 the earnings decline of those job losers was 7.6 percent and the foregone earnings increase of the comparison group was 4.4 percent. The paper says that implies a total loss of 12 percent. For 2011–2013 the two pieces were 1.6 percent and 2 percent, and the paper says the total was 3.6 percent. The comparison sample is drawn from the CPS outgoing rotation groups. The adjustment for job losers inside that comparison sample is in Appendix I. The 12 percent is not Helwig’s citation of a 15.2 percent loss. That citation was to NBER Working Paper 9707, which this file is not, and which was not opened.
+
+## What was not kept
+
+The concluding remarks say that almost 25 percent of the job losers who found jobs were employed full time, and that only about 35–40 percent of people who lost a job in 2007–2009 were employed full time in January 2010. The same paragraph says about 52 percent of full-time job losers were employed in January 2010 and 80 percent of those were full time. Section 6.1 had already put the part-time share among full-time job losers at 20 percent in 2010. Those sentences do not describe the same fact. The 25 percent and the 35–40 percent are DROP. The 52 percent, the 80 percent, and the 20 percent stay.
+
+No sex-specific, race-specific, or industry-specific job-loss rate is printed. Table 1’s −0.0595 and −0.1062 are not those rates. The reweighting formula is not printed. A rate for 2013–2015, or for 2023–2025, is not in this file.
+
+See [[involuntary-job-loss]] and [[displacement]].
