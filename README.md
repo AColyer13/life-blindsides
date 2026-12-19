@@ -1,30 +1,33 @@
-# Life's Blindsides
+# Life Blindsides
 
 Which adverse events are most likely to blindside an American over a lifetime, and what are the published chances of each?
 
-Most people never picture the life that starts after a spouse dies. The same absence of a picture surrounds divorce, the death of a parent or a child, involuntary job loss, a serious diagnosis, disability, a serious accident, medical debt, eviction or foreclosure, crime victimization, and natural disasters. This repository holds a short front door for that question and a research wiki for the figures.
+This repository holds the research wiki for that question and a static reading edition of the gated pages. The site quotes figures only as the wiki already recorded them: with the year, the population, and the source. A group rate is not a personal destiny.
 
-The app does not display rates. A number belongs in `research/wiki/` only after a primary source has been opened and the claim has been gated.
+Live site: [https://acolyer13.github.io/life-blindsides/](https://acolyer13.github.io/life-blindsides/)
 
-## Run locally
-
-```bash
-npm install
-npm run dev
-```
-
-The dev server binds to `0.0.0.0` on port `43123`, or on `$PORT` when that variable is set. Open [http://127.0.0.1:43123](http://127.0.0.1:43123).
+## Build locally
 
 ```bash
-npm run build
+node scripts/build.js
 ```
+
+The script uses Node’s built-in `fs` and `path` only. It parses `research/wiki/` into `_site/`, writes `.nojekyll`, and fails if entries are empty, internal links are broken, or a non-allowlisted file would be published.
+
+Open `_site/index.html` through a local static server so `./data/wiki.json` can load:
+
+```bash
+python3 -m http.server 4173 --directory _site
+```
+
+Then visit [http://127.0.0.1:4173/](http://127.0.0.1:4173/).
 
 ## Layout
 
-- `app/` is the skeleton: a title, a short introduction, and a shared layout.
-- `research/` is the wiki and the blocked autoresearch workspace. Read `research/AGENTS.md` before changing it.
-- `research/wiki/` is where sourced claims are filed.
-- `research/program.md` is `DRAFT` / `BLOCKED`. `research/lab/prepare.py` and `research/lab/train.py` stay `UNCONFIGURED`. Do not run them.
-- `research/raw/` is human-owned. Agents do not add sources there.
+- `research/wiki/` is the compiled wiki: syntheses, concepts, sources, and entities.
+- `site/` is the zero-dependency HTML, CSS, and JavaScript shell.
+- `scripts/build.js` renders the wiki into `_site/`.
+- `research/program.md` stays `DRAFT` / `BLOCKED`. Do not run `research/lab/prepare.py` or `research/lab/train.py`.
+- `research/research-brief.md`, `research/findings.tsv`, and `research/findings-log.md` are provenance. Leave them byte for byte.
 
-`research/research-brief.md`, `research/findings.tsv`, and `research/findings-log.md` are provenance. Leave them byte for byte.
+Internal logs and lab files are not copied into the published site.
